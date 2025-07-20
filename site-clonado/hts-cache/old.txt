@@ -1,0 +1,5 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+22:12:37	17944/17944	---MCZ	200	added ('OK')	text/html	date:Sun,%2013%20Jul%202025%2003:12:36%20GMT	https://exemplo.com/	site-clonado/exemplo.com/index.html	(from )
+22:12:37	805/805	---M--	200	added ('OK')	text/plain	etag:%2266e1801f-325%22	https://exemplo.com/robots.txt		(from )
+22:12:38	13914/13914	---MCZ	200	added ('OK')	text/html	etag:%22d38t1s6yafiwaqi-gzip%22	https://exemplo.com/privacy.html	site-clonado/exemplo.com/privacy.html	(from https://exemplo.com/)
+22:12:39	17944/17944	---MCZ	200	added ('OK')	text/html	date:Sun,%2013%20Jul%202025%2003:12:38%20GMT	https://exemplo.com/GET	site-clonado/exemplo.com/GET.html	(from https://exemplo.com/)

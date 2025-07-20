@@ -1,0 +1,7 @@
+Mirror in progress since Sat, 12 Jul 2025 22:54:47 .. please wait!
+httrack https://talleystory.shop -O site-clonado -%v 
+To pause the engine: create an empty file named 'hts-stop.lock'
+PID=13371
+UID=1000
+GID=1000
+START=1752378887
