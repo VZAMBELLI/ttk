@@ -1,0 +1,28 @@
+
+/* RODAPÉ - VISUAL ORIGINAL */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  background-color: #f9f9f9;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+}
+.footer-link {
+  color: #000;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+.footer-link:hover {
+  text-decoration: underline;
+}
+.app-badges {
+  display: flex;
+  gap: 10px;
+  padding: 10px 20px;
+}
+.app-badges img {
+  height: 40px;
+}
+
